@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Multiplication Program</h2>
+    <p>This program multiplies two numbers. If the second number is undefined, its value will be taken as 5.</p>
+
+    <button onclick="multiply(4)">Click Me</button>
+    <p id="result"></p>
+
+    <script>
+        function multiply(a, b) {
+            if (b == undefined) {
+                alert("The value of b is undefined");
+                b = 5;
+            }
+
+            var result = a * b;
+
+            document.getElementById("result").innerHTML = result;
+        }
+    </script>
+</body>
+
+</html>
